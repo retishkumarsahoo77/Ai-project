@@ -1,0 +1,10 @@
+{
+  "name": "funno-learning-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Funno Learning Studio static frontend with Supabase backend",
+  "scripts": {
+    "dev": "python -m http.server 5500 --directory Funno_Learning_Studio_Codebase/frontend",
+    "start": "python -m http.server 5500 --directory Funno_Learning_Studio_Codebase/frontend"
+  }
+}
